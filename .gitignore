@@ -1,0 +1,32 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Nextflow
+work/
+.nextflow*
+.cache/
+reports/
+timeline.html
+trace.txt
+
+# Data/Results
+data/*
+!data/.gitkeep
+results/*
+!results/.gitkeep
+models/*
+!models/.gitkeep

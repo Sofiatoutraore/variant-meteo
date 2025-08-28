@@ -1,0 +1,19 @@
+name: gatk_env
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - openjdk=17
+  - samtools
+  - bcftools
+  - bwa-mem2
+  - fastqc
+  - trim-galore
+  - gatk4
+  - pandas
+  - scikit-learn
+  - xgboost
+  - pip
+  - pip:
+      - pyvcf3
